@@ -1,0 +1,6 @@
+{
+  "name": "Onda Local",
+  "description": "Reproductor de audio local por carpetas con soporte MP3, WAV y más, gestión de lista (agregar o reemplazar) y reproducción lineal o aleatoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

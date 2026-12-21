@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Onda Local</string>
+
+    <!-- Navigation -->
+    <string name="nav_now_playing">Reproduciendo</string>
+    <string name="nav_playlist">Lista</string>
+
+    <!-- Now Playing -->
+    <string name="now_playing_subtitle">Audio local del dispositivo</string>
+    <string name="no_track_selected">Sin pista activa</string>
+    <string name="no_track_hint">Elige una carpeta con tus archivos MP3, WAV, FLAC u OGG para comenzar a escuchar.</string>
+    <string name="unknown_artist">Artista desconocido</string>
+    <string name="unknown_album">Álbum desconocido</string>
+    <string name="playback_mode_label">Modo de reproducción</string>
+    <string name="playback_mode_linear">Lineal</string>
+    <string name="playback_mode_random">Aleatoria</string>
+    <string name="playback_mode_linear_desc">Reproduce las pistas en el orden de la lista</string>
+    <string name="playback_mode_random_desc">Reproduce las pistas en orden aleatorio</string>
+    <string name="repeat_off">Sin repetir</string>
+    <string name="repeat_all">Repetir lista</string>
+    <string name="repeat_one">Repetir pista</string>
+    <string name="queue_position_format">Pista %1$d de %2$d</string>
+
+    <!-- Controls Content Descriptions -->
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_next_track">Siguiente pista</string>
+    <string name="cd_previous_track">Pista anterior</string>
+    <string name="cd_toggle_shuffle">Alternar entre reproducción lineal y aleatoria</string>
+    <string name="cd_toggle_repeat">Cambiar modo de repetición</string>
+    <string name="cd_open_folder">Elegir carpeta de audio</string>
+    <string name="cd_remove_track">Quitar pista de la lista</string>
+    <string name="cd_clear_playlist">Vaciar lista de reproducción</string>
+    <string name="cd_search_tracks">Buscar en la lista</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="cd_album_art">Carátula de audio</string>
+    <string name="cd_empty_folder_art">Ilustración de carpeta de audio vacía</string>
+    <string name="cd_expand_player">Abrir reproductor completo</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlist_title">Lista de reproducción</string>
+    <string name="action_choose_folder">Elegir carpeta</string>
+    <string name="action_add_folder">Agregar carpeta</string>
+    <string name="action_clear_list">Vaciar</string>
+    <string name="search_placeholder">Buscar título, artista o carpeta…</string>
+    <string name="filter_all_folders">Todas</string>
+    <string name="empty_playlist_title">Tu música local, lista para sonar</string>
+    <string name="empty_playlist_description">Selecciona cualquier carpeta del celular. Buscaremos automáticamente archivos MP3, WAV, FLAC, M4A, OGG y más.</string>
+    <string name="scanning_folder">Escaneando carpeta…</string>
+    <string name="scanning_folder_detail">Buscando archivos de audio compatibles</string>
+    <string name="no_search_results">No hay pistas que coincidan con tu búsqueda.</string>
+    <string name="playlist_summary_single">1 pista • %1$s</string>
+    <string name="playlist_summary_plural">%1$d pistas • %2$s</string>
+    <string name="folders_count_single">1 carpeta</string>
+    <string name="folders_count_plural">%1$d carpetas</string>
+
+    <!-- Folder Choice Dialog (Add vs Replace) -->
+    <string name="folder_dialog_title">¿Qué deseas hacer con la lista?</string>
+    <string name="folder_dialog_message_single">Se encontró 1 archivo de audio en «%1$s». ¿Quieres agregarlo a la lista actual o reemplazar la lista?</string>
+    <string name="folder_dialog_message_plural">Se encontraron %1$d archivos de audio en «%2$s». ¿Quieres agregarlos a la lista actual o reemplazar la lista?</string>
+    <string name="folder_dialog_append">Agregar a la lista actual</string>
+    <string name="folder_dialog_append_hint">Conserva tus pistas actuales y añade las nuevas al final</string>
+    <string name="folder_dialog_replace">Reemplazar lista actual</string>
+    <string name="folder_dialog_replace_hint">Borra la lista actual y carga solo esta carpeta</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Clear Playlist Dialog -->
+    <string name="clear_dialog_title">¿Vaciar la lista actual?</string>
+    <string name="clear_dialog_message">Se quitarán todas las pistas de la lista de reproducción. Tus archivos originales en el celular no serán modificados.</string>
+    <string name="action_confirm_clear">Vaciar lista</string>
+
+    <!-- Feedback / Messages -->
+    <string name="msg_no_audio_found">No se encontraron archivos de audio compatibles en «%1$s».</string>
+    <string name="msg_folder_loaded_single">Se cargó 1 pista de «%1$s».</string>
+    <string name="msg_folder_loaded_plural">Se cargaron %1$d pistas de «%2$s».</string>
+    <string name="msg_folder_appended">Se agregaron %1$d pistas nuevas de «%2$s».</string>
+    <string name="msg_folder_appended_duplicates">Se agregaron %1$d pistas nuevas (%2$d ya estaban en la lista).</string>
+    <string name="msg_folder_all_duplicates">Todas las pistas de «%1$s» ya están en la lista actual.</string>
+    <string name="msg_folder_replaced">Lista reemplazada con %1$d pistas de «%2$s».</string>
+    <string name="msg_playlist_cleared">Lista de reproducción vaciada.</string>
+    <string name="msg_track_removed">Pista quitada de la lista.</string>
+    <string name="msg_scan_error">No se pudo leer la carpeta seleccionada. Intenta elegirla de nuevo.</string>
+    <string name="msg_playback_error">No se pudo reproducir «%1$s». Verifica que el archivo siga disponible.</string>
+    <string name="msg_mode_random_active">Reproducción aleatoria activada</string>
+    <string name="msg_mode_linear_active">Reproducción lineal activada</string>
+</resources>
